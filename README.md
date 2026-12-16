@@ -7,13 +7,20 @@ The full game client, version 1.0.1.155, split into 7-Zip files.
 - `NiZhan_Client.7z.001`: launcher, program files, movies and settings
 - `CookedPC_*.7z.*`: game data (maps, characters, weapons and so on)
 
-## Space needed
+## Easy install (recommended)
 
-- Download: about 59 GB
-- Installed: about 106 GB
-- Keep about 165 GB free while installing. You can delete the downloaded files afterwards.
+1. Download only [Install.bat](https://github.com/armangido/cookedpc/releases/download/v155/Install.bat).
+2. Double-click it. If Windows warns about an unknown publisher, click **More info > Run anyway**.
+3. Choose an install folder, or press Enter for `D:\NiZhan`.
+4. Wait until it says **Done**, then start the game with the **Ni Zhan** shortcut on your desktop.
 
-## How to install
+It downloads about 59 GB, checks every file and unpacks it for you. You need Windows 10 or newer and about 110 GB of free space.
+
+**If it stops, run `Install.bat` again and choose the same folder.** It continues where it left off. Don't delete the `_download` folder until it is done.
+
+## Manual install
+
+You need about 165 GB of free space: 59 GB for the download and 106 GB for the game.
 
 1. Download **every** file from the release into one folder.
 2. Install [7-Zip](https://www.7-zip.org/).
