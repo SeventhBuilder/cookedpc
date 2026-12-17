@@ -1,5 +1,8 @@
 # Ni Zhan client v155
 
+In preparation for beta testing the server and see 
+which natives crashes and gets hit so it can be 
+ported faithfully from the v155
 The full game client, version 1.0.1.155, split into 7-Zip files.
 
 **Download: https://github.com/armangido/cookedpc/releases/tag/v155**
